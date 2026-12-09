@@ -5,7 +5,7 @@
 
 **An AI form coach for seated strength training.** Prop up a phone, open Seated in the browser, and it learns your own best form, then warns you when it starts to slip, so wheelchair users and older adults can train safely without a trainer.
 
-Nittany AI Challenge 2026–27 · Prototype Phase · Gitika Saini
+Nittany AI Challenge 2026-27 | Prototype Phase | Gitika Saini
 
 ## How it works
 - **AI pose tracking:** MediaPipe Pose Landmarker tracks 33 body points in 3D, on the device.
